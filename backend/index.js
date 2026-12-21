@@ -62,6 +62,8 @@ app.post('/sendemail', function (req, res) {
     })
 })
 // Start Server
-app.listen(5000, function () {
-    console.log("Server Started on Port 5000");
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, function () {
+    console.log("Server Started on Port " + PORT);
 });
